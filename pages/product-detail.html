@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - FMLK</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="header-notice">
+        Worldwide Delivery & Pickup From Store Options Available
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="nav-center">
+                <a href="../index.html" class="logo">
+                    <img src="https://fmlk.lk/cdn/shop/files/262CF083-1F8B-41AB-A174-2A775BFEB365_300x.png?v=1614309120" alt="FMLK" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-icon" aria-label="Search"><i class="fas fa-search"></i></a>
+                <a href="login.html" class="nav-icon" aria-label="Login"><i class="fas fa-user"></i></a>
+                <a href="cart.html" class="nav-icon" aria-label="Cart"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <a href="../index.html">HOME</a>
+            <a href="sarees.html">SAREES</a>
+            <a href="dresses.html">DRESSES</a>
+            <a href="tops.html">TOPS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </nav>
+
+    <section class="product-detail">
+        <div class="product-detail-grid">
+            <div class="product-images">
+                <div class="product-main-image">
+                    <img id="mainImage" src="https://fmlk.lk/cdn/shop/products/fwwf_720x.jpg?v=1662200240" alt="Product Image">
+                </div>
+                <div class="product-thumbnails">
+                    <img class="thumbnail active" src="https://fmlk.lk/cdn/shop/products/fwwf_720x.jpg?v=1662200240" alt="Thumbnail 1" onclick="changeImage(this)">
+                    <img class="thumbnail" src="https://fmlk.lk/cdn/shop/products/jnjnj_720x.jpg?v=1754903537" alt="Thumbnail 2" onclick="changeImage(this)">
+                    <img class="thumbnail" src="https://fmlk.lk/cdn/shop/products/vzcd_720x.jpg?v=1662171135" alt="Thumbnail 3" onclick="changeImage(this)">
+                </div>
+            </div>
+
+            <div class="product-detail-info">
+                <h1>Urban Drape Rockies Blue Handwoven Saree</h1>
+                <div class="product-detail-price">38,000 LKR</div>
+                
+                <div class="product-description">
+                    <p>Experience the elegance of handwoven craftsmanship with this exquisite Rockies Blue saree. Made from premium quality fabric, this saree features intricate handwoven patterns that showcase traditional Sri Lankan artistry.</p>
+                    <p>Perfect for special occasions, weddings, or formal events. The rich blue color is complemented by subtle golden accents that add a touch of sophistication.</p>
+                </div>
+
+                <div class="product-options">
+                    <label for="size">Size:</label>
+                    <select id="size" name="size">
+                        <option value="free-size">Free Size (5.5m with blouse piece)</option>
+                    </select>
+                </div>
+
+                <div class="product-options">
+                    <label for="quantity">Quantity:</label>
+                    <select id="quantity" name="quantity">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                    </select>
+                </div>
+
+                <button class="btn-primary add-to-cart-btn" onclick="addToCart()">
+                    <i class="fas fa-shopping-cart"></i> Add to Cart
+                </button>
+
+                <div class="product-meta">
+                    <h3>Product Details</h3>
+                    <ul>
+                        <li><strong>Fabric:</strong> Handwoven Cotton Silk</li>
+                        <li><strong>Length:</strong> 5.5 meters</li>
+                        <li><strong>Blouse:</strong> Included (80cm)</li>
+                        <li><strong>Care:</strong> Dry clean only</li>
+                        <li><strong>Color:</strong> Blue with golden accents</li>
+                        <li><strong>Origin:</strong> Sri Lanka</li>
+                    </ul>
+                </div>
+
+                <div class="product-meta">
+                    <h3>Delivery & Returns</h3>
+                    <p><i class="fas fa-truck"></i> Free shipping on orders over 10,000 LKR</p>
+                    <p><i class="fas fa-undo"></i> 14-day return policy</p>
+                    <p><i class="fas fa-store"></i> Store pickup available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Quick links</h4>
+                    <ul>
+                        <li><a href="store.html">Our Store</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="delivery.html">Delivery Policy</a></li>
+                        <li><a href="returns.html">Return - Exchange Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                        <li><a href="size-guide.html">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Newsletter</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn-primary">SUBSCRIBE</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025, FMLK</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+    <script>
+        function changeImage(thumbnail) {
+            // Remove active class from all thumbnails
+            document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+            // Add active class to clicked thumbnail
+            thumbnail.classList.add('active');
+            // Change main image
+            const mainImage = document.getElementById('mainImage');
+            mainImage.src = thumbnail.src.replace('100x140', '600x900');
+        }
+
+        function addToCart() {
+            const quantity = document.getElementById('quantity').value;
+            alert(`Added ${quantity} item(s) to cart!`);
+        }
+    </script>
+</body>
+</html>

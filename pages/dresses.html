@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dresses - FMLK</title>
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="header-notice">
+        Worldwide Delivery & Pickup From Store Options Available
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            <div class="nav-center">
+                <a href="../index.html" class="logo">
+                    <img src="https://fmlk.lk/cdn/shop/files/262CF083-1F8B-41AB-A174-2A775BFEB365_300x.png?v=1614309120" alt="FMLK" class="logo-img">
+                </a>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="nav-icon" aria-label="Search"><i class="fas fa-search"></i></a>
+                <a href="login.html" class="nav-icon" aria-label="Login"><i class="fas fa-user"></i></a>
+                <a href="cart.html" class="nav-icon" aria-label="Cart"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+        </div>
+        <div class="nav-menu" id="navMenu">
+            <a href="../index.html">HOME</a>
+            <a href="sarees.html">SAREES</a>
+            <a href="dresses.html" class="active">DRESSES</a>
+            <a href="tops.html">TOPS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT US</a>
+        </div>
+    </nav>
+
+    <section class="page-header">
+        <h1>DRESSES</h1>
+        <p>Contemporary styles for the modern woman</p>
+    </section>
+
+    <section class="product-layout">
+        <!-- Filter Sidebar -->
+        <aside class="filter-sidebar" id="filterSidebar">
+            <div class="filter-header">
+                <h3><i class="fas fa-sliders-h"></i> Filters</h3>
+                <button class="close-filter-btn" id="closeFilterBtn" aria-label="Close filters">
+                    <i class="fas fa-times"></i>
+                </button>
+                <button class="clear-filters-btn" id="clearAllFilters">Clear All</button>
+            </div>
+
+            <!-- Active Filters -->
+            <div class="active-filters" id="activeFilters"></div>
+
+            <!-- Sort By -->
+            <div class="filter-group">
+                <div class="filter-group-header">
+                    <h4>Sort By</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-group-content">
+                    <select class="sort-select" id="sortSelect">
+                        <option value="default">Featured</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="newest">Newest Arrivals</option>
+                        <option value="name-az">Name: A to Z</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Price Range -->
+            <div class="filter-group">
+                <div class="filter-group-header">
+                    <h4>Price Range</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-group-content">
+                    <div class="price-options">
+                        <div class="price-option">
+                            <input type="radio" name="price" id="price-all" value="all" checked>
+                            <label for="price-all">All Prices</label>
+                        </div>
+                        <div class="price-option">
+                            <input type="radio" name="price" id="price-under-15k" value="0-15000">
+                            <label for="price-under-15k">Under 15,000 LKR</label>
+                        </div>
+                        <div class="price-option">
+                            <input type="radio" name="price" id="price-15k-20k" value="15000-20000">
+                            <label for="price-15k-20k">15,000 - 20,000 LKR</label>
+                        </div>
+                        <div class="price-option">
+                            <input type="radio" name="price" id="price-20k-30k" value="20000-30000">
+                            <label for="price-20k-30k">20,000 - 30,000 LKR</label>
+                        </div>
+                        <div class="price-option">
+                            <input type="radio" name="price" id="price-above-30k" value="30000-999999">
+                            <label for="price-above-30k">Above 30,000 LKR</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Style -->
+            <div class="filter-group">
+                <div class="filter-group-header">
+                    <h4>Style</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-group-content">
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="style-maxi" value="maxi" data-filter="style">
+                            <label for="style-maxi">Maxi</label>
+                            <span class="count">1</span>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="style-midi" value="midi" data-filter="style">
+                            <label for="style-midi">Midi</label>
+                            <span class="count">2</span>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="style-wrap" value="wrap" data-filter="style">
+                            <label for="style-wrap">Wrap</label>
+                            <span class="count">2</span>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="style-shift" value="shift" data-filter="style">
+                            <label for="style-shift">Shift</label>
+                            <span class="count">1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Occasion -->
+            <div class="filter-group">
+                <div class="filter-group-header">
+                    <h4>Occasion</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-group-content">
+                    <div class="checkbox-group">
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="occasion-wedding" value="wedding" data-filter="occasion">
+                            <label for="occasion-wedding">Wedding</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="occasion-casual" value="casual" data-filter="occasion">
+                            <label for="occasion-casual">Casual</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="occasion-party" value="party" data-filter="occasion">
+                            <label for="occasion-party">Party</label>
+                        </div>
+                        <div class="checkbox-item">
+                            <input type="checkbox" id="occasion-work" value="work" data-filter="occasion">
+                            <label for="occasion-work">Work</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Size -->
+            <div class="filter-group">
+                <div class="filter-group-header">
+                    <h4>Size</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-group-content">
+                    <div class="size-options">
+                        <button class="size-btn" data-size="xs">XS</button>
+                        <button class="size-btn" data-size="s">S</button>
+                        <button class="size-btn" data-size="m">M</button>
+                        <button class="size-btn" data-size="l">L</button>
+                        <button class="size-btn" data-size="xl">XL</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Color -->
+            <div class="filter-group">
+                <div class="filter-group-header">
+                    <h4>Color</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-group-content">
+                    <div class="color-options">
+                        <button class="color-swatch color-red" data-color="red" title="Red" aria-label="Red"></button>
+                        <button class="color-swatch color-grey" data-color="grey" title="Grey" aria-label="Grey"></button>
+                        <button class="color-swatch color-blue" data-color="blue" title="Blue" aria-label="Blue"></button>
+                        <button class="color-swatch color-black" data-color="black" title="Black" aria-label="Black"></button>
+                        <button class="color-swatch color-yellow" data-color="yellow" title="Yellow" aria-label="Yellow"></button>
+                        <button class="color-swatch color-green" data-color="green" title="Green" aria-label="Green"></button>
+                        <button class="color-swatch color-pink" data-color="pink" title="Pink" aria-label="Pink"></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Availability -->
+            <div class="filter-group">
+                <div class="filter-group-header">
+                    <h4>Availability</h4>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="filter-group-content">
+                    <div class="availability-toggle">
+                        <label>In Stock Only</label>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="inStockOnly" checked>
+                            <span class="toggle-slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Filter Overlay for Mobile -->
+        <div class="filter-overlay" id="filterOverlay"></div>
+
+        <!-- Product Content -->
+        <div class="product-content">
+            <!-- Results Header -->
+            <div class="results-header">
+                <p class="results-count">Showing <strong id="productCount">6</strong> products</p>
+                <div class="view-options">
+                    <button class="mobile-filter-btn" id="mobileFilterBtn">
+                        <i class="fas fa-filter"></i> Filters
+                    </button>
+                    <div class="view-toggle">
+                        <button class="view-btn active" data-view="grid" aria-label="Grid view">
+                            <i class="fas fa-th"></i>
+                        </button>
+                        <button class="view-btn" data-view="list" aria-label="List view">
+                            <i class="fas fa-list"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="productGrid">
+                <div class="product-card" data-category="wrap" data-price="12760" data-color="red" data-occasion="party" data-size="xs,s,m,l" data-stock="true">
+                    <div class="product-image">
+                        <img src="https://fmlk.lk/cdn/shop/products/1_077ea745-4b1d-402f-9548-0e97a28c73ed_720x.jpg?v=1630642213" alt="Queen Of Heart Dress">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Queen Of Heart Dress</h3>
+                        <p class="product-price">12,760 LKR</p>
+                        <a href="product-detail.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="wrap" data-price="16135" data-color="grey" data-occasion="casual,work" data-size="s,m,l,xl" data-stock="true">
+                    <div class="product-image">
+                        <img src="https://fmlk.lk/cdn/shop/files/grey_wrap_dress_720x.jpg?v=1753764520" alt="Grey Kimono Wrap Dress">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Grey Kimono Wrap Dress</h3>
+                        <p class="product-price">16,135 LKR</p>
+                        <a href="product-detail.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="wrap" data-price="16135" data-color="blue" data-occasion="casual" data-size="xs,s,m,l" data-stock="true">
+                    <div class="product-image">
+                        <img src="https://fmlk.lk/cdn/shop/files/grey_wrap_dress_720x.jpg?v=1753764520" alt="Indigo Tie Dye Kimono Wrap Dress">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Indigo Tie Dye Kimono Wrap Dress</h3>
+                        <p class="product-price">16,135 LKR</p>
+                        <a href="product-detail.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="product-card" data-category="shift" data-price="25260" data-color="yellow" data-occasion="casual,work" data-size="s,m,l" data-stock="true">
+                    <div class="product-image">
+                        <img src="https://fmlk.lk/cdn/shop/products/1_077ea745-4b1d-402f-9548-0e97a28c73ed_720x.jpg?v=1630642213" alt="Yellow block batik shift dress">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Yellow block batik shift dress</h3>
+                        <p class="product-price">25,260 LKR</p>
+                        <a href="product-detail.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="midi" data-price="14500" data-color="blue" data-occasion="work,casual" data-size="xs,s,m,l,xl" data-stock="true">
+                    <div class="product-image">
+                        <img src="https://fmlk.lk/cdn/shop/files/grey_wrap_dress_720x.jpg?v=1753764520" alt="Navy Midi Dress">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Navy Midi Dress</h3>
+                        <p class="product-price">14,500 LKR</p>
+                        <a href="product-detail.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="maxi" data-price="19900" data-color="green" data-occasion="casual,party" data-size="s,m,l" data-stock="true">
+                    <div class="product-image">
+                        <img src="https://fmlk.lk/cdn/shop/products/1_077ea745-4b1d-402f-9548-0e97a28c73ed_720x.jpg?v=1630642213" alt="Green Floral Dress">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-title">Green Floral Maxi Dress</h3>
+                        <p class="product-price">19,900 LKR</p>
+                        <a href="product-detail.html" class="btn-secondary">View Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- No Results Message -->
+            <div class="no-results" id="noResults" style="display: none;">
+                <i class="fas fa-search"></i>
+                <h3>No products found</h3>
+                <p>Try adjusting your filters to find what you're looking for.</p>
+                <button class="btn-secondary" onclick="clearAllFilters()">Clear All Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>Quick links</h4>
+                    <ul>
+                        <li><a href="store.html">Our Store</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="delivery.html">Delivery Policy</a></li>
+                        <li><a href="returns.html">Return - Exchange Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faqs.html">FAQs</a></li>
+                        <li><a href="size-guide.html">Size Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Newsletter</h4>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit" class="btn-primary">SUBSCRIBE</button>
+                    </form>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025, FMLK</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/main.js"></script>
+</body>
+</html>
